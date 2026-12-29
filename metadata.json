@@ -1,0 +1,6 @@
+{
+  "name": "LAMC NEXORA — AIVERSE",
+  "description": "The modular AI workspace inside the LAMC NEXORA creator and developer ecosystem for intelligent conversations, code engineering, debugging, and brainstorming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
